@@ -1,0 +1,282 @@
+[
+  {
+    "word": "The",
+    "surprisal": 10.373730659484863
+  },
+  {
+    "word": "International",
+    "surprisal": 10.82275390625
+  },
+  {
+    "word": "Union",
+    "surprisal": 11.815187454223633
+  },
+  {
+    "word": "of",
+    "surprisal": 13.022042274475098
+  },
+  {
+    "word": "Pure",
+    "surprisal": 12.694981575012207
+  },
+  {
+    "word": "and",
+    "surprisal": 18.083335876464844
+  },
+  {
+    "word": "Applied",
+    "surprisal": 14.878188133239746
+  },
+  {
+    "word": "Chemistry",
+    "surprisal": 10.6608247756958
+  },
+  {
+    "word": "(IUPAC)",
+    "surprisal": 85.30080223083496
+  },
+  {
+    "word": "is",
+    "surprisal": 9.763042449951172
+  },
+  {
+    "word": "the",
+    "surprisal": 8.53964614868164
+  },
+  {
+    "word": "global",
+    "surprisal": 8.404541015625
+  },
+  {
+    "word": "organization",
+    "surprisal": 11.268669128417969
+  },
+  {
+    "word": "that",
+    "surprisal": 12.540810585021973
+  },
+  {
+    "word": "controls",
+    "surprisal": 12.500043869018555
+  },
+  {
+    "word": "chemical",
+    "surprisal": 9.810715675354004
+  },
+  {
+    "word": "names.",
+    "surprisal": 25.808176040649414
+  },
+  {
+    "word": "IUPAC",
+    "surprisal": 45.57245063781738
+  },
+  {
+    "word": "confirmed",
+    "surprisal": 13.721964836120605
+  },
+  {
+    "word": "the",
+    "surprisal": 8.73603630065918
+  },
+  {
+    "word": "new",
+    "surprisal": 9.57130241394043
+  },
+  {
+    "word": "elements",
+    "surprisal": 6.54305362701416
+  },
+  {
+    "word": "on",
+    "surprisal": 11.484793663024902
+  },
+  {
+    "word": "30",
+    "surprisal": 13.785536766052246
+  },
+  {
+    "word": "December,",
+    "surprisal": 26.148903846740723
+  },
+  {
+    "word": "2015",
+    "surprisal": 23.004833579063416
+  },
+  {
+    "word": "after",
+    "surprisal": 9.88519287109375
+  },
+  {
+    "word": "examining",
+    "surprisal": 14.30976676940918
+  },
+  {
+    "word": "studies",
+    "surprisal": 14.15582275390625
+  },
+  {
+    "word": "dating",
+    "surprisal": 11.570801734924316
+  },
+  {
+    "word": "back",
+    "surprisal": 9.638222694396973
+  },
+  {
+    "word": "to",
+    "surprisal": 10.797842025756836
+  },
+  {
+    "word": "2004.",
+    "surprisal": 33.62469267845154
+  },
+  {
+    "word": "The",
+    "surprisal": 9.748174667358398
+  },
+  {
+    "word": "scientists",
+    "surprisal": 9.673653602600098
+  },
+  {
+    "word": "who",
+    "surprisal": 10.789952278137207
+  },
+  {
+    "word": "found",
+    "surprisal": 12.697993278503418
+  },
+  {
+    "word": "them",
+    "surprisal": 12.975022315979004
+  },
+  {
+    "word": "must",
+    "surprisal": 9.997701644897461
+  },
+  {
+    "word": "now",
+    "surprisal": 9.027990341186523
+  },
+  {
+    "word": "think",
+    "surprisal": 11.96658992767334
+  },
+  {
+    "word": "of",
+    "surprisal": 10.685744285583496
+  },
+  {
+    "word": "formal",
+    "surprisal": 8.268362045288086
+  },
+  {
+    "word": "names",
+    "surprisal": 9.39107894897461
+  },
+  {
+    "word": "for",
+    "surprisal": 11.623936653137207
+  },
+  {
+    "word": "the",
+    "surprisal": 9.293852806091309
+  },
+  {
+    "word": "elements,",
+    "surprisal": 25.349178314208984
+  },
+  {
+    "word": "which",
+    "surprisal": 9.86842155456543
+  },
+  {
+    "word": "have",
+    "surprisal": 10.941530227661133
+  },
+  {
+    "word": "the",
+    "surprisal": 9.367383003234863
+  },
+  {
+    "word": "atomic",
+    "surprisal": 9.73508071899414
+  },
+  {
+    "word": "numbers,",
+    "surprisal": 19.37289047241211
+  },
+  {
+    "word": "113,",
+    "surprisal": 26.69045239686966
+  },
+  {
+    "word": "115,",
+    "surprisal": 31.324927353300154
+  },
+  {
+    "word": "117,",
+    "surprisal": 31.93461822718382
+  },
+  {
+    "word": "and",
+    "surprisal": 9.517792701721191
+  },
+  {
+    "word": "118.",
+    "surprisal": 35.315686574205756
+  },
+  {
+    "word": "The",
+    "surprisal": 10.084183692932129
+  },
+  {
+    "word": "atomic",
+    "surprisal": 9.755899429321289
+  },
+  {
+    "word": "number",
+    "surprisal": 7.326154708862305
+  },
+  {
+    "word": "is",
+    "surprisal": 9.445600509643555
+  },
+  {
+    "word": "the",
+    "surprisal": 8.34776782989502
+  },
+  {
+    "word": "number",
+    "surprisal": 12.977327346801758
+  },
+  {
+    "word": "of",
+    "surprisal": 10.76682186126709
+  },
+  {
+    "word": "protons",
+    "surprisal": 40.75871467590332
+  },
+  {
+    "word": "in",
+    "surprisal": 11.49511432647705
+  },
+  {
+    "word": "an",
+    "surprisal": 9.92497444152832
+  },
+  {
+    "word": "element's",
+    "surprisal": 24.227094650268555
+  },
+  {
+    "word": "atomic",
+    "surprisal": 10.869782447814941
+  },
+  {
+    "word": "nucleus.",
+    "surprisal": 29.075725555419922
+  }
+]

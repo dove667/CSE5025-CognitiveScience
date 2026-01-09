@@ -1,0 +1,390 @@
+[
+  {
+    "word": "“The",
+    "surprisal": 15.895418167114258
+  },
+  {
+    "word": "Occupy",
+    "surprisal": 7.194684982299805
+  },
+  {
+    "word": "Wall",
+    "surprisal": 13.009350776672363
+  },
+  {
+    "word": "Street",
+    "surprisal": 8.617138862609863
+  },
+  {
+    "word": "movement",
+    "surprisal": 9.789145469665527
+  },
+  {
+    "word": "was",
+    "surprisal": 12.342798233032227
+  },
+  {
+    "word": "a",
+    "surprisal": 9.705465316772461
+  },
+  {
+    "word": "good",
+    "surprisal": 11.435904502868652
+  },
+  {
+    "word": "one",
+    "surprisal": 12.147223472595215
+  },
+  {
+    "word": "and",
+    "surprisal": 9.64274787902832
+  },
+  {
+    "word": "had",
+    "surprisal": 8.678253173828125
+  },
+  {
+    "word": "some",
+    "surprisal": 9.70563793182373
+  },
+  {
+    "word": "important",
+    "surprisal": 9.715576171875
+  },
+  {
+    "word": "things",
+    "surprisal": 11.887956619262695
+  },
+  {
+    "word": "to",
+    "surprisal": 13.319193840026855
+  },
+  {
+    "word": "say",
+    "surprisal": 13.778607368469238
+  },
+  {
+    "word": "about",
+    "surprisal": 9.865586280822754
+  },
+  {
+    "word": "income",
+    "surprisal": 8.91174602508545
+  },
+  {
+    "word": "inequality",
+    "surprisal": 10.623231887817383
+  },
+  {
+    "word": "but",
+    "surprisal": 9.787327766418457
+  },
+  {
+    "word": "it",
+    "surprisal": 9.972840309143066
+  },
+  {
+    "word": "singled",
+    "surprisal": 14.999831199645996
+  },
+  {
+    "word": "out",
+    "surprisal": 8.856348991394043
+  },
+  {
+    "word": "the",
+    "surprisal": 7.954511642456055
+  },
+  {
+    "word": "1%",
+    "surprisal": 16.08272695541382
+  },
+  {
+    "word": "and",
+    "surprisal": 10.619832038879395
+  },
+  {
+    "word": "painted",
+    "surprisal": 12.276920318603516
+  },
+  {
+    "word": "them",
+    "surprisal": 11.745769500732422
+  },
+  {
+    "word": "globally",
+    "surprisal": 11.588956832885742
+  },
+  {
+    "word": "as",
+    "surprisal": 8.16395092010498
+  },
+  {
+    "word": "something",
+    "surprisal": 10.028067588806152
+  },
+  {
+    "word": "negative,”",
+    "surprisal": 25.159876823425293
+  },
+  {
+    "word": "said",
+    "surprisal": 7.091012954711914
+  },
+  {
+    "word": "Jamie",
+    "surprisal": 12.082255363464355
+  },
+  {
+    "word": "Traeger-Muney,",
+    "surprisal": 87.35935020446777
+  },
+  {
+    "word": "a",
+    "surprisal": 11.376853942871094
+  },
+  {
+    "word": "wealth",
+    "surprisal": 10.075465202331543
+  },
+  {
+    "word": "psychologist",
+    "surprisal": 11.542245864868164
+  },
+  {
+    "word": "and",
+    "surprisal": 10.944962501525879
+  },
+  {
+    "word": "founder",
+    "surprisal": 11.570892333984375
+  },
+  {
+    "word": "of",
+    "surprisal": 10.754410743713379
+  },
+  {
+    "word": "the",
+    "surprisal": 9.042150497436523
+  },
+  {
+    "word": "Wealth",
+    "surprisal": 6.372530460357666
+  },
+  {
+    "word": "Legacy",
+    "surprisal": 6.9986443519592285
+  },
+  {
+    "word": "Group.",
+    "surprisal": 27.02102756500244
+  },
+  {
+    "word": "The",
+    "surprisal": 9.145737648010254
+  },
+  {
+    "word": "media,",
+    "surprisal": 26.698847770690918
+  },
+  {
+    "word": "she",
+    "surprisal": 11.828901290893555
+  },
+  {
+    "word": "said,",
+    "surprisal": 21.721829414367676
+  },
+  {
+    "word": "is",
+    "surprisal": 10.875377655029297
+  },
+  {
+    "word": "partly",
+    "surprisal": 8.536865234375
+  },
+  {
+    "word": "to",
+    "surprisal": 15.029579162597656
+  },
+  {
+    "word": "blame",
+    "surprisal": 13.197132110595703
+  },
+  {
+    "word": "for",
+    "surprisal": 11.714132308959961
+  },
+  {
+    "word": "making",
+    "surprisal": 11.956117630004883
+  },
+  {
+    "word": "the",
+    "surprisal": 9.281508445739746
+  },
+  {
+    "word": "rich",
+    "surprisal": 6.847565174102783
+  },
+  {
+    "word": "“feel",
+    "surprisal": 33.37520980834961
+  },
+  {
+    "word": "like",
+    "surprisal": 10.504403114318848
+  },
+  {
+    "word": "they",
+    "surprisal": 11.338037490844727
+  },
+  {
+    "word": "need",
+    "surprisal": 11.753814697265625
+  },
+  {
+    "word": "to",
+    "surprisal": 9.324454307556152
+  },
+  {
+    "word": "hide",
+    "surprisal": 9.815971374511719
+  },
+  {
+    "word": "or",
+    "surprisal": 10.858388900756836
+  },
+  {
+    "word": "feel",
+    "surprisal": 10.78288459777832
+  },
+  {
+    "word": "ashamed”.",
+    "surprisal": 23.19328784942627
+  },
+  {
+    "word": "“Sometimes,",
+    "surprisal": 47.41559314727783
+  },
+  {
+    "word": "I",
+    "surprisal": 11.217019081115723
+  },
+  {
+    "word": "am",
+    "surprisal": 10.546507835388184
+  },
+  {
+    "word": "shocked",
+    "surprisal": 12.664670944213867
+  },
+  {
+    "word": "by",
+    "surprisal": 13.01375675201416
+  },
+  {
+    "word": "things",
+    "surprisal": 9.95487117767334
+  },
+  {
+    "word": "that",
+    "surprisal": 8.862616539001465
+  },
+  {
+    "word": "people",
+    "surprisal": 9.54521656036377
+  },
+  {
+    "word": "say.",
+    "surprisal": 31.316555976867676
+  },
+  {
+    "word": "You",
+    "surprisal": 14.849091529846191
+  },
+  {
+    "word": "would",
+    "surprisal": 12.714377403259277
+  },
+  {
+    "word": "never",
+    "surprisal": 10.370569229125977
+  },
+  {
+    "word": "refer",
+    "surprisal": 14.133926391601562
+  },
+  {
+    "word": "to",
+    "surprisal": 10.615793228149414
+  },
+  {
+    "word": "another",
+    "surprisal": 10.498588562011719
+  },
+  {
+    "word": "group",
+    "surprisal": 8.66418170928955
+  },
+  {
+    "word": "of",
+    "surprisal": 13.329562187194824
+  },
+  {
+    "word": "people",
+    "surprisal": 10.92408275604248
+  },
+  {
+    "word": "in",
+    "surprisal": 9.329920768737793
+  },
+  {
+    "word": "the",
+    "surprisal": 9.649744033813477
+  },
+  {
+    "word": "way",
+    "surprisal": 10.734013557434082
+  },
+  {
+    "word": "that",
+    "surprisal": 4.385693550109863
+  },
+  {
+    "word": "it",
+    "surprisal": 10.738166809082031
+  },
+  {
+    "word": "seems",
+    "surprisal": 11.41052532196045
+  },
+  {
+    "word": "perfectly",
+    "surprisal": 7.351179122924805
+  },
+  {
+    "word": "normal",
+    "surprisal": 13.74959659576416
+  },
+  {
+    "word": "to",
+    "surprisal": 6.686001300811768
+  },
+  {
+    "word": "refer",
+    "surprisal": 13.606903076171875
+  },
+  {
+    "word": "to",
+    "surprisal": 8.742586135864258
+  },
+  {
+    "word": "wealth",
+    "surprisal": 9.574514389038086
+  },
+  {
+    "word": "holders.”",
+    "surprisal": 24.502342224121094
+  }
+]

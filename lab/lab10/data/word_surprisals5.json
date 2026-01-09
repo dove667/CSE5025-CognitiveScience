@@ -1,0 +1,490 @@
+[
+  {
+    "word": "“It's",
+    "surprisal": 25.19459056854248
+  },
+  {
+    "word": "really",
+    "surprisal": 5.286782264709473
+  },
+  {
+    "word": "isolating",
+    "surprisal": 33.13758945465088
+  },
+  {
+    "word": "to",
+    "surprisal": 8.416248321533203
+  },
+  {
+    "word": "have",
+    "surprisal": 8.222833633422852
+  },
+  {
+    "word": "a",
+    "surprisal": 10.601304054260254
+  },
+  {
+    "word": "lot",
+    "surprisal": 13.727499961853027
+  },
+  {
+    "word": "of",
+    "surprisal": 8.505395889282227
+  },
+  {
+    "word": "money.",
+    "surprisal": 27.17808723449707
+  },
+  {
+    "word": "People's",
+    "surprisal": 30.461732864379883
+  },
+  {
+    "word": "reactions",
+    "surprisal": 15.794376373291016
+  },
+  {
+    "word": "to",
+    "surprisal": 10.373722076416016
+  },
+  {
+    "word": "you",
+    "surprisal": 7.615331649780273
+  },
+  {
+    "word": "can",
+    "surprisal": 10.63485336303711
+  },
+  {
+    "word": "be",
+    "surprisal": 12.125635147094727
+  },
+  {
+    "word": "scary,”",
+    "surprisal": 21.556567192077637
+  },
+  {
+    "word": "said",
+    "surprisal": 7.30549430847168
+  },
+  {
+    "word": "Barbara",
+    "surprisal": 10.194620132446289
+  },
+  {
+    "word": "Nusbaum,",
+    "surprisal": 51.05246829986572
+  },
+  {
+    "word": "an",
+    "surprisal": 8.15677261352539
+  },
+  {
+    "word": "expert",
+    "surprisal": 11.251531600952148
+  },
+  {
+    "word": "in",
+    "surprisal": 8.800630569458008
+  },
+  {
+    "word": "money",
+    "surprisal": 9.689937591552734
+  },
+  {
+    "word": "psychology.",
+    "surprisal": 29.65065097808838
+  },
+  {
+    "word": "“We",
+    "surprisal": 28.482585906982422
+  },
+  {
+    "word": "are",
+    "surprisal": 9.910566329956055
+  },
+  {
+    "word": "all",
+    "surprisal": 8.136775016784668
+  },
+  {
+    "word": "taught",
+    "surprisal": 13.166643142700195
+  },
+  {
+    "word": "not",
+    "surprisal": 8.243042945861816
+  },
+  {
+    "word": "to",
+    "surprisal": 9.56909465789795
+  },
+  {
+    "word": "talk",
+    "surprisal": 9.989458084106445
+  },
+  {
+    "word": "about",
+    "surprisal": 10.376131057739258
+  },
+  {
+    "word": "money.",
+    "surprisal": 29.19979476928711
+  },
+  {
+    "word": "It's",
+    "surprisal": 27.89829730987549
+  },
+  {
+    "word": "not",
+    "surprisal": 9.400232315063477
+  },
+  {
+    "word": "polite",
+    "surprisal": 12.856698989868164
+  },
+  {
+    "word": "to",
+    "surprisal": 8.78911018371582
+  },
+  {
+    "word": "talk",
+    "surprisal": 11.012146949768066
+  },
+  {
+    "word": "about",
+    "surprisal": 9.382654190063477
+  },
+  {
+    "word": "money.",
+    "surprisal": 31.564324378967285
+  },
+  {
+    "word": "Ironically,",
+    "surprisal": 32.77593994140625
+  },
+  {
+    "word": "it's",
+    "surprisal": 23.08088207244873
+  },
+  {
+    "word": "harder",
+    "surprisal": 12.471097946166992
+  },
+  {
+    "word": "to",
+    "surprisal": 10.572539329528809
+  },
+  {
+    "word": "talk",
+    "surprisal": 9.95563793182373
+  },
+  {
+    "word": "about",
+    "surprisal": 8.63526725769043
+  },
+  {
+    "word": "having",
+    "surprisal": 10.556602478027344
+  },
+  {
+    "word": "money",
+    "surprisal": 9.156441688537598
+  },
+  {
+    "word": "than",
+    "surprisal": 10.155801773071289
+  },
+  {
+    "word": "it",
+    "surprisal": 8.893170356750488
+  },
+  {
+    "word": "is",
+    "surprisal": 10.7498779296875
+  },
+  {
+    "word": "to",
+    "surprisal": 10.451441764831543
+  },
+  {
+    "word": "talk",
+    "surprisal": 10.48990249633789
+  },
+  {
+    "word": "about",
+    "surprisal": 7.491072177886963
+  },
+  {
+    "word": "not",
+    "surprisal": 11.171366691589355
+  },
+  {
+    "word": "having",
+    "surprisal": 9.877708435058594
+  },
+  {
+    "word": "money.",
+    "surprisal": 32.99999141693115
+  },
+  {
+    "word": "It's",
+    "surprisal": 27.925800323486328
+  },
+  {
+    "word": "much",
+    "surprisal": 7.424445629119873
+  },
+  {
+    "word": "more",
+    "surprisal": 12.65880012512207
+  },
+  {
+    "word": "socially",
+    "surprisal": 9.60395622253418
+  },
+  {
+    "word": "acceptable",
+    "surprisal": 16.06123924255371
+  },
+  {
+    "word": "to",
+    "surprisal": 8.920999526977539
+  },
+  {
+    "word": "say",
+    "surprisal": 10.2196044921875
+  },
+  {
+    "word": "‘I",
+    "surprisal": 31.844048500061035
+  },
+  {
+    "word": "am",
+    "surprisal": 11.238106727600098
+  },
+  {
+    "word": "broke.",
+    "surprisal": 35.982988357543945
+  },
+  {
+    "word": "Things",
+    "surprisal": 18.551942825317383
+  },
+  {
+    "word": "are",
+    "surprisal": 10.271784782409668
+  },
+  {
+    "word": "hard.'",
+    "surprisal": 24.072138786315918
+  },
+  {
+    "word": "You",
+    "surprisal": 15.085464477539062
+  },
+  {
+    "word": "can't",
+    "surprisal": 21.7492618560791
+  },
+  {
+    "word": "say",
+    "surprisal": 10.784147262573242
+  },
+  {
+    "word": "‘I",
+    "surprisal": 26.828303337097168
+  },
+  {
+    "word": "have",
+    "surprisal": 11.120014190673828
+  },
+  {
+    "word": "a",
+    "surprisal": 12.239412307739258
+  },
+  {
+    "word": "ton",
+    "surprisal": 18.253963470458984
+  },
+  {
+    "word": "of",
+    "surprisal": 11.587571144104004
+  },
+  {
+    "word": "money.'",
+    "surprisal": 24.640779495239258
+  },
+  {
+    "word": "You",
+    "surprisal": 15.040666580200195
+  },
+  {
+    "word": "have",
+    "surprisal": 8.730961799621582
+  },
+  {
+    "word": "to",
+    "surprisal": 8.9918212890625
+  },
+  {
+    "word": "keep",
+    "surprisal": 11.442419052124023
+  },
+  {
+    "word": "a",
+    "surprisal": 10.50888729095459
+  },
+  {
+    "word": "lot",
+    "surprisal": 17.098989486694336
+  },
+  {
+    "word": "of",
+    "surprisal": 9.45643424987793
+  },
+  {
+    "word": "your",
+    "surprisal": 10.81031608581543
+  },
+  {
+    "word": "life",
+    "surprisal": 8.896589279174805
+  },
+  {
+    "word": "private.”",
+    "surprisal": 20.25553321838379
+  },
+  {
+    "word": "As",
+    "surprisal": 10.954194068908691
+  },
+  {
+    "word": "a",
+    "surprisal": 11.32900619506836
+  },
+  {
+    "word": "result,",
+    "surprisal": 28.05220603942871
+  },
+  {
+    "word": "Cockrell",
+    "surprisal": 31.592005729675293
+  },
+  {
+    "word": "points",
+    "surprisal": 14.686980247497559
+  },
+  {
+    "word": "out,",
+    "surprisal": 22.381446838378906
+  },
+  {
+    "word": "the",
+    "surprisal": 9.965721130371094
+  },
+  {
+    "word": "rich",
+    "surprisal": 11.861503601074219
+  },
+  {
+    "word": "tend",
+    "surprisal": 10.718772888183594
+  },
+  {
+    "word": "to",
+    "surprisal": 9.565862655639648
+  },
+  {
+    "word": "hang",
+    "surprisal": 14.333474159240723
+  },
+  {
+    "word": "out",
+    "surprisal": 7.108743190765381
+  },
+  {
+    "word": "with",
+    "surprisal": 11.532144546508789
+  },
+  {
+    "word": "other",
+    "surprisal": 8.840691566467285
+  },
+  {
+    "word": "rich",
+    "surprisal": 8.827155113220215
+  },
+  {
+    "word": "Americans,",
+    "surprisal": 33.000131607055664
+  },
+  {
+    "word": "not",
+    "surprisal": 9.153159141540527
+  },
+  {
+    "word": "out",
+    "surprisal": 10.164639472961426
+  },
+  {
+    "word": "of",
+    "surprisal": 12.663067817687988
+  },
+  {
+    "word": "snobbery",
+    "surprisal": 57.375619888305664
+  },
+  {
+    "word": "but",
+    "surprisal": 13.430957794189453
+  },
+  {
+    "word": "in",
+    "surprisal": 9.29669189453125
+  },
+  {
+    "word": "order",
+    "surprisal": 16.29692268371582
+  },
+  {
+    "word": "to",
+    "surprisal": 9.851350784301758
+  },
+  {
+    "word": "be",
+    "surprisal": 9.44969367980957
+  },
+  {
+    "word": "around",
+    "surprisal": 9.176008224487305
+  },
+  {
+    "word": "those",
+    "surprisal": 9.75210952758789
+  },
+  {
+    "word": "who",
+    "surprisal": 11.154106140136719
+  },
+  {
+    "word": "understand",
+    "surprisal": 13.858026504516602
+  },
+  {
+    "word": "them",
+    "surprisal": 11.835587501525879
+  },
+  {
+    "word": "and",
+    "surprisal": 11.167448043823242
+  },
+  {
+    "word": "their",
+    "surprisal": 12.020736694335938
+  },
+  {
+    "word": "problems.",
+    "surprisal": 32.06700611114502
+  }
+]

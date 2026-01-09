@@ -1,0 +1,594 @@
+[
+  {
+    "word": "“There",
+    "surprisal": 14.225483894348145
+  },
+  {
+    "word": "will",
+    "surprisal": 11.174832344055176
+  },
+  {
+    "word": "be",
+    "surprisal": 8.570839881896973
+  },
+  {
+    "word": "just",
+    "surprisal": 11.147902488708496
+  },
+  {
+    "word": "enough",
+    "surprisal": 7.481378078460693
+  },
+  {
+    "word": "water",
+    "surprisal": 8.217923164367676
+  },
+  {
+    "word": "if",
+    "surprisal": 9.82733154296875
+  },
+  {
+    "word": "the",
+    "surprisal": 8.453561782836914
+  },
+  {
+    "word": "proportion",
+    "surprisal": 10.734439849853516
+  },
+  {
+    "word": "of",
+    "surprisal": 8.864370346069336
+  },
+  {
+    "word": "animal-based",
+    "surprisal": 19.74877166748047
+  },
+  {
+    "word": "foods",
+    "surprisal": 12.200468063354492
+  },
+  {
+    "word": "is",
+    "surprisal": 10.988926887512207
+  },
+  {
+    "word": "limited",
+    "surprisal": 13.78278923034668
+  },
+  {
+    "word": "to",
+    "surprisal": 9.781645774841309
+  },
+  {
+    "word": "5%",
+    "surprisal": 13.780937910079956
+  },
+  {
+    "word": "of",
+    "surprisal": 10.798861503601074
+  },
+  {
+    "word": "total",
+    "surprisal": 7.57485294342041
+  },
+  {
+    "word": "calories",
+    "surprisal": 10.049951553344727
+  },
+  {
+    "word": "and",
+    "surprisal": 10.553178787231445
+  },
+  {
+    "word": "considerable",
+    "surprisal": 12.063705444335938
+  },
+  {
+    "word": "regional",
+    "surprisal": 6.875116348266602
+  },
+  {
+    "word": "water",
+    "surprisal": 10.208518028259277
+  },
+  {
+    "word": "deficits",
+    "surprisal": 15.570895195007324
+  },
+  {
+    "word": "can",
+    "surprisal": 11.90769100189209
+  },
+  {
+    "word": "be",
+    "surprisal": 9.813237190246582
+  },
+  {
+    "word": "met",
+    "surprisal": 14.545841217041016
+  },
+  {
+    "word": "by",
+    "surprisal": 9.391275405883789
+  },
+  {
+    "word": "a",
+    "surprisal": 12.073396682739258
+  },
+  {
+    "word": "reliable",
+    "surprisal": 7.480760097503662
+  },
+  {
+    "word": "system",
+    "surprisal": 12.701733589172363
+  },
+  {
+    "word": "of",
+    "surprisal": 11.181039810180664
+  },
+  {
+    "word": "food",
+    "surprisal": 9.053498268127441
+  },
+  {
+    "word": "trade.”",
+    "surprisal": 18.76049280166626
+  },
+  {
+    "word": "Dire",
+    "surprisal": 8.098518371582031
+  },
+  {
+    "word": "warnings",
+    "surprisal": 11.78767204284668
+  },
+  {
+    "word": "of",
+    "surprisal": 11.715066909790039
+  },
+  {
+    "word": "water",
+    "surprisal": 10.502203941345215
+  },
+  {
+    "word": "scarcity",
+    "surprisal": 13.46879768371582
+  },
+  {
+    "word": "limiting",
+    "surprisal": 11.910514831542969
+  },
+  {
+    "word": "food",
+    "surprisal": 7.777937412261963
+  },
+  {
+    "word": "production",
+    "surprisal": 11.980595588684082
+  },
+  {
+    "word": "come",
+    "surprisal": 12.335394859313965
+  },
+  {
+    "word": "as",
+    "surprisal": 9.759773254394531
+  },
+  {
+    "word": "Oxfam",
+    "surprisal": 51.71033954620361
+  },
+  {
+    "word": "and",
+    "surprisal": 11.032201766967773
+  },
+  {
+    "word": "the",
+    "surprisal": 10.697929382324219
+  },
+  {
+    "word": "UN",
+    "surprisal": 6.411172866821289
+  },
+  {
+    "word": "prepare",
+    "surprisal": 12.294602394104004
+  },
+  {
+    "word": "for",
+    "surprisal": 12.079787254333496
+  },
+  {
+    "word": "a",
+    "surprisal": 11.005626678466797
+  },
+  {
+    "word": "possible",
+    "surprisal": 9.594600677490234
+  },
+  {
+    "word": "second",
+    "surprisal": 10.528661727905273
+  },
+  {
+    "word": "global",
+    "surprisal": 8.662088394165039
+  },
+  {
+    "word": "food",
+    "surprisal": 8.69041633605957
+  },
+  {
+    "word": "crisis",
+    "surprisal": 12.027963638305664
+  },
+  {
+    "word": "in",
+    "surprisal": 11.417165756225586
+  },
+  {
+    "word": "five",
+    "surprisal": 12.524938583374023
+  },
+  {
+    "word": "years.",
+    "surprisal": 28.17106819152832
+  },
+  {
+    "word": "Prices",
+    "surprisal": 16.164281845092773
+  },
+  {
+    "word": "for",
+    "surprisal": 10.064610481262207
+  },
+  {
+    "word": "staples",
+    "surprisal": 10.897098541259766
+  },
+  {
+    "word": "such",
+    "surprisal": 16.353057861328125
+  },
+  {
+    "word": "as",
+    "surprisal": 12.301886558532715
+  },
+  {
+    "word": "corn",
+    "surprisal": 9.060501098632812
+  },
+  {
+    "word": "and",
+    "surprisal": 12.133591651916504
+  },
+  {
+    "word": "wheat",
+    "surprisal": 13.164200782775879
+  },
+  {
+    "word": "have",
+    "surprisal": 14.06648063659668
+  },
+  {
+    "word": "risen",
+    "surprisal": 13.995955467224121
+  },
+  {
+    "word": "nearly",
+    "surprisal": 10.489558219909668
+  },
+  {
+    "word": "50%",
+    "surprisal": 21.71774959564209
+  },
+  {
+    "word": "on",
+    "surprisal": 12.316938400268555
+  },
+  {
+    "word": "international",
+    "surprisal": 10.271665573120117
+  },
+  {
+    "word": "markets",
+    "surprisal": 12.863712310791016
+  },
+  {
+    "word": "since",
+    "surprisal": 12.13138484954834
+  },
+  {
+    "word": "June,",
+    "surprisal": 28.379383087158203
+  },
+  {
+    "word": "triggered",
+    "surprisal": 15.93005084991455
+  },
+  {
+    "word": "by",
+    "surprisal": 11.305946350097656
+  },
+  {
+    "word": "severe",
+    "surprisal": 10.27082347869873
+  },
+  {
+    "word": "droughts",
+    "surprisal": 26.1229190826416
+  },
+  {
+    "word": "in",
+    "surprisal": 12.885605812072754
+  },
+  {
+    "word": "the",
+    "surprisal": 10.661662101745605
+  },
+  {
+    "word": "US",
+    "surprisal": 14.290875434875488
+  },
+  {
+    "word": "and",
+    "surprisal": 11.840487480163574
+  },
+  {
+    "word": "Russia,",
+    "surprisal": 25.637757301330566
+  },
+  {
+    "word": "and",
+    "surprisal": 10.485997200012207
+  },
+  {
+    "word": "weak",
+    "surprisal": 9.831588745117188
+  },
+  {
+    "word": "monsoon",
+    "surprisal": 37.06699562072754
+  },
+  {
+    "word": "rains",
+    "surprisal": 11.165672302246094
+  },
+  {
+    "word": "in",
+    "surprisal": 13.988187789916992
+  },
+  {
+    "word": "Asia.",
+    "surprisal": 26.26687240600586
+  },
+  {
+    "word": "More",
+    "surprisal": 15.726740837097168
+  },
+  {
+    "word": "than",
+    "surprisal": 12.46568775177002
+  },
+  {
+    "word": "18",
+    "surprisal": 7.485297679901123
+  },
+  {
+    "word": "million",
+    "surprisal": 8.317503929138184
+  },
+  {
+    "word": "people",
+    "surprisal": 12.677888870239258
+  },
+  {
+    "word": "are",
+    "surprisal": 10.287762641906738
+  },
+  {
+    "word": "already",
+    "surprisal": 5.777824401855469
+  },
+  {
+    "word": "facing",
+    "surprisal": 11.722721099853516
+  },
+  {
+    "word": "serious",
+    "surprisal": 10.918218612670898
+  },
+  {
+    "word": "food",
+    "surprisal": 8.934666633605957
+  },
+  {
+    "word": "shortages",
+    "surprisal": 15.387239456176758
+  },
+  {
+    "word": "across",
+    "surprisal": 11.74592113494873
+  },
+  {
+    "word": "the",
+    "surprisal": 12.417696952819824
+  },
+  {
+    "word": "Sahel.",
+    "surprisal": 51.39605140686035
+  },
+  {
+    "word": "Oxfam",
+    "surprisal": 59.509586334228516
+  },
+  {
+    "word": "has",
+    "surprisal": 13.398633003234863
+  },
+  {
+    "word": "forecast",
+    "surprisal": 12.05523681640625
+  },
+  {
+    "word": "that",
+    "surprisal": 7.858031272888184
+  },
+  {
+    "word": "the",
+    "surprisal": 10.785137176513672
+  },
+  {
+    "word": "price",
+    "surprisal": 8.989971160888672
+  },
+  {
+    "word": "spike",
+    "surprisal": 11.888544082641602
+  },
+  {
+    "word": "will",
+    "surprisal": 10.674163818359375
+  },
+  {
+    "word": "have",
+    "surprisal": 13.124744415283203
+  },
+  {
+    "word": "a",
+    "surprisal": 12.740011215209961
+  },
+  {
+    "word": "devastating",
+    "surprisal": 11.807104110717773
+  },
+  {
+    "word": "impact",
+    "surprisal": 15.593603134155273
+  },
+  {
+    "word": "in",
+    "surprisal": 11.281454086303711
+  },
+  {
+    "word": "developing",
+    "surprisal": 12.339507102966309
+  },
+  {
+    "word": "countries",
+    "surprisal": 11.304023742675781
+  },
+  {
+    "word": "that",
+    "surprisal": 11.704269409179688
+  },
+  {
+    "word": "rely",
+    "surprisal": 13.905988693237305
+  },
+  {
+    "word": "heavily",
+    "surprisal": 13.924102783203125
+  },
+  {
+    "word": "on",
+    "surprisal": 11.323309898376465
+  },
+  {
+    "word": "food",
+    "surprisal": 10.991613388061523
+  },
+  {
+    "word": "imports,",
+    "surprisal": 31.238473892211914
+  },
+  {
+    "word": "including",
+    "surprisal": 10.582260131835938
+  },
+  {
+    "word": "parts",
+    "surprisal": 18.59920310974121
+  },
+  {
+    "word": "of",
+    "surprisal": 13.812102317810059
+  },
+  {
+    "word": "Latin",
+    "surprisal": 11.867362022399902
+  },
+  {
+    "word": "America,",
+    "surprisal": 28.801612854003906
+  },
+  {
+    "word": "North",
+    "surprisal": 11.927035331726074
+  },
+  {
+    "word": "Africa",
+    "surprisal": 11.24651050567627
+  },
+  {
+    "word": "and",
+    "surprisal": 10.746162414550781
+  },
+  {
+    "word": "the",
+    "surprisal": 11.745280265808105
+  },
+  {
+    "word": "Middle",
+    "surprisal": 17.022357940673828
+  },
+  {
+    "word": "East.",
+    "surprisal": 30.254799842834473
+  },
+  {
+    "word": "Food",
+    "surprisal": 11.447720527648926
+  },
+  {
+    "word": "shortages",
+    "surprisal": 15.210508346557617
+  },
+  {
+    "word": "in",
+    "surprisal": 12.198808670043945
+  },
+  {
+    "word": "2008",
+    "surprisal": 23.965713262557983
+  },
+  {
+    "word": "led",
+    "surprisal": 13.865716934204102
+  },
+  {
+    "word": "to",
+    "surprisal": 11.488758087158203
+  },
+  {
+    "word": "civil",
+    "surprisal": 10.854791641235352
+  },
+  {
+    "word": "unrest",
+    "surprisal": 12.689203262329102
+  },
+  {
+    "word": "in",
+    "surprisal": 11.920671463012695
+  },
+  {
+    "word": "28",
+    "surprisal": 11.488866806030273
+  },
+  {
+    "word": "countries.",
+    "surprisal": 28.996206283569336
+  }
+]

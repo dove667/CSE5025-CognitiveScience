@@ -1,0 +1,262 @@
+[
+  {
+    "word": "Chemists",
+    "surprisal": 20.811251640319824
+  },
+  {
+    "word": "have",
+    "surprisal": 10.26077651977539
+  },
+  {
+    "word": "waited",
+    "surprisal": 13.255858421325684
+  },
+  {
+    "word": "a",
+    "surprisal": 13.19957447052002
+  },
+  {
+    "word": "long",
+    "surprisal": 7.68797492980957
+  },
+  {
+    "word": "time",
+    "surprisal": 12.199156761169434
+  },
+  {
+    "word": "to",
+    "surprisal": 11.146844863891602
+  },
+  {
+    "word": "find",
+    "surprisal": 13.770535469055176
+  },
+  {
+    "word": "a",
+    "surprisal": 10.330769538879395
+  },
+  {
+    "word": "new",
+    "surprisal": 9.363462448120117
+  },
+  {
+    "word": "element",
+    "surprisal": 9.448858261108398
+  },
+  {
+    "word": "and,",
+    "surprisal": 28.193988800048828
+  },
+  {
+    "word": "now,",
+    "surprisal": 23.355131149291992
+  },
+  {
+    "word": "researchers",
+    "surprisal": 12.64545726776123
+  },
+  {
+    "word": "in",
+    "surprisal": 10.97948169708252
+  },
+  {
+    "word": "Japan,",
+    "surprisal": 29.283695220947266
+  },
+  {
+    "word": "Russia",
+    "surprisal": 9.658865928649902
+  },
+  {
+    "word": "and",
+    "surprisal": 10.868762016296387
+  },
+  {
+    "word": "the",
+    "surprisal": 12.384967803955078
+  },
+  {
+    "word": "US",
+    "surprisal": 12.422225952148438
+  },
+  {
+    "word": "have",
+    "surprisal": 9.79263687133789
+  },
+  {
+    "word": "discovered",
+    "surprisal": 13.631595611572266
+  },
+  {
+    "word": "four.",
+    "surprisal": 29.457465171813965
+  },
+  {
+    "word": "The",
+    "surprisal": 12.27538013458252
+  },
+  {
+    "word": "four",
+    "surprisal": 9.599405288696289
+  },
+  {
+    "word": "new",
+    "surprisal": 12.131921768188477
+  },
+  {
+    "word": "elements",
+    "surprisal": 11.88021469116211
+  },
+  {
+    "word": "will",
+    "surprisal": 11.845759391784668
+  },
+  {
+    "word": "be",
+    "surprisal": 11.272237777709961
+  },
+  {
+    "word": "added",
+    "surprisal": 15.279855728149414
+  },
+  {
+    "word": "to",
+    "surprisal": 10.484024047851562
+  },
+  {
+    "word": "the",
+    "surprisal": 9.316576957702637
+  },
+  {
+    "word": "periodic",
+    "surprisal": 8.7400484085083
+  },
+  {
+    "word": "table.",
+    "surprisal": 28.435644149780273
+  },
+  {
+    "word": "They",
+    "surprisal": 14.610318183898926
+  },
+  {
+    "word": "are",
+    "surprisal": 8.644672393798828
+  },
+  {
+    "word": "the",
+    "surprisal": 9.08869743347168
+  },
+  {
+    "word": "first",
+    "surprisal": 11.254867553710938
+  },
+  {
+    "word": "elements",
+    "surprisal": 9.423321723937988
+  },
+  {
+    "word": "to",
+    "surprisal": 11.789257049560547
+  },
+  {
+    "word": "be",
+    "surprisal": 10.892261505126953
+  },
+  {
+    "word": "added",
+    "surprisal": 10.156000137329102
+  },
+  {
+    "word": "since",
+    "surprisal": 10.089926719665527
+  },
+  {
+    "word": "2011,",
+    "surprisal": 33.63939809799194
+  },
+  {
+    "word": "when",
+    "surprisal": 8.552762985229492
+  },
+  {
+    "word": "elements",
+    "surprisal": 7.9686150550842285
+  },
+  {
+    "word": "114",
+    "surprisal": 12.182085379958153
+  },
+  {
+    "word": "and",
+    "surprisal": 10.804708480834961
+  },
+  {
+    "word": "116",
+    "surprisal": 19.700983699876815
+  },
+  {
+    "word": "were",
+    "surprisal": 10.628531455993652
+  },
+  {
+    "word": "included.",
+    "surprisal": 34.7742223739624
+  },
+  {
+    "word": "The",
+    "surprisal": 12.849661827087402
+  },
+  {
+    "word": "new",
+    "surprisal": 9.95267391204834
+  },
+  {
+    "word": "elements,",
+    "surprisal": 24.45872211456299
+  },
+  {
+    "word": "all",
+    "surprisal": 10.59613037109375
+  },
+  {
+    "word": "very",
+    "surprisal": 6.684732437133789
+  },
+  {
+    "word": "radioactive,",
+    "surprisal": 24.030076026916504
+  },
+  {
+    "word": "complete",
+    "surprisal": 9.760180473327637
+  },
+  {
+    "word": "the",
+    "surprisal": 9.542790412902832
+  },
+  {
+    "word": "seventh",
+    "surprisal": 11.083106994628906
+  },
+  {
+    "word": "row",
+    "surprisal": 11.73144245147705
+  },
+  {
+    "word": "of",
+    "surprisal": 11.407010078430176
+  },
+  {
+    "word": "the",
+    "surprisal": 10.40629768371582
+  },
+  {
+    "word": "periodic",
+    "surprisal": 11.570794105529785
+  },
+  {
+    "word": "table.",
+    "surprisal": 31.249832153320312
+  }
+]

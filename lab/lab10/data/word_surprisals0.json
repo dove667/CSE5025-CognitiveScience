@@ -1,0 +1,514 @@
+[
+  {
+    "word": "Leading",
+    "surprisal": 7.479872226715088
+  },
+  {
+    "word": "water",
+    "surprisal": 8.367713928222656
+  },
+  {
+    "word": "scientists",
+    "surprisal": 8.482955932617188
+  },
+  {
+    "word": "have",
+    "surprisal": 10.769632339477539
+  },
+  {
+    "word": "issued",
+    "surprisal": 11.12173843383789
+  },
+  {
+    "word": "one",
+    "surprisal": 13.558938980102539
+  },
+  {
+    "word": "of",
+    "surprisal": 12.579282760620117
+  },
+  {
+    "word": "the",
+    "surprisal": 9.988134384155273
+  },
+  {
+    "word": "sternest",
+    "surprisal": 22.70120620727539
+  },
+  {
+    "word": "warnings",
+    "surprisal": 9.612650871276855
+  },
+  {
+    "word": "yet",
+    "surprisal": 8.340904235839844
+  },
+  {
+    "word": "about",
+    "surprisal": 11.205012321472168
+  },
+  {
+    "word": "global",
+    "surprisal": 8.487258911132812
+  },
+  {
+    "word": "food",
+    "surprisal": 7.172137260437012
+  },
+  {
+    "word": "supplies,",
+    "surprisal": 27.1715087890625
+  },
+  {
+    "word": "saying",
+    "surprisal": 12.29239559173584
+  },
+  {
+    "word": "that",
+    "surprisal": 8.790364265441895
+  },
+  {
+    "word": "the",
+    "surprisal": 10.515320777893066
+  },
+  {
+    "word": "world's",
+    "surprisal": 24.53227996826172
+  },
+  {
+    "word": "population",
+    "surprisal": 8.510019302368164
+  },
+  {
+    "word": "may",
+    "surprisal": 13.439790725708008
+  },
+  {
+    "word": "have",
+    "surprisal": 11.58738899230957
+  },
+  {
+    "word": "to",
+    "surprisal": 10.082612991333008
+  },
+  {
+    "word": "switch",
+    "surprisal": 11.267670631408691
+  },
+  {
+    "word": "almost",
+    "surprisal": 9.182870864868164
+  },
+  {
+    "word": "completely",
+    "surprisal": 11.259374618530273
+  },
+  {
+    "word": "to",
+    "surprisal": 11.549835205078125
+  },
+  {
+    "word": "a",
+    "surprisal": 11.343683242797852
+  },
+  {
+    "word": "vegetarian",
+    "surprisal": 8.227158546447754
+  },
+  {
+    "word": "diet",
+    "surprisal": 12.215256690979004
+  },
+  {
+    "word": "by",
+    "surprisal": 10.08537483215332
+  },
+  {
+    "word": "2050",
+    "surprisal": 32.507521629333496
+  },
+  {
+    "word": "to",
+    "surprisal": 10.3280668258667
+  },
+  {
+    "word": "avoid",
+    "surprisal": 11.985301971435547
+  },
+  {
+    "word": "catastrophic",
+    "surprisal": 7.759459018707275
+  },
+  {
+    "word": "shortages.",
+    "surprisal": 30.70408535003662
+  },
+  {
+    "word": "Humans",
+    "surprisal": 13.097167015075684
+  },
+  {
+    "word": "derive",
+    "surprisal": 16.616485595703125
+  },
+  {
+    "word": "about",
+    "surprisal": 11.667884826660156
+  },
+  {
+    "word": "20%",
+    "surprisal": 20.354119300842285
+  },
+  {
+    "word": "of",
+    "surprisal": 12.206199645996094
+  },
+  {
+    "word": "their",
+    "surprisal": 12.27660083770752
+  },
+  {
+    "word": "protein",
+    "surprisal": 8.611836433410645
+  },
+  {
+    "word": "from",
+    "surprisal": 11.811860084533691
+  },
+  {
+    "word": "animal-based",
+    "surprisal": 19.864209175109863
+  },
+  {
+    "word": "products",
+    "surprisal": 15.130233764648438
+  },
+  {
+    "word": "now,",
+    "surprisal": 28.432095527648926
+  },
+  {
+    "word": "but",
+    "surprisal": 11.046677589416504
+  },
+  {
+    "word": "this",
+    "surprisal": 12.22616958618164
+  },
+  {
+    "word": "may",
+    "surprisal": 13.386316299438477
+  },
+  {
+    "word": "need",
+    "surprisal": 16.798391342163086
+  },
+  {
+    "word": "to",
+    "surprisal": 10.958913803100586
+  },
+  {
+    "word": "drop",
+    "surprisal": 13.883177757263184
+  },
+  {
+    "word": "to",
+    "surprisal": 10.717727661132812
+  },
+  {
+    "word": "just",
+    "surprisal": 11.359435081481934
+  },
+  {
+    "word": "5%",
+    "surprisal": 23.734110832214355
+  },
+  {
+    "word": "to",
+    "surprisal": 11.081233024597168
+  },
+  {
+    "word": "feed",
+    "surprisal": 11.280574798583984
+  },
+  {
+    "word": "the",
+    "surprisal": 12.066804885864258
+  },
+  {
+    "word": "extra",
+    "surprisal": 7.930851459503174
+  },
+  {
+    "word": "two",
+    "surprisal": 13.651032447814941
+  },
+  {
+    "word": "billion",
+    "surprisal": 8.823486328125
+  },
+  {
+    "word": "people",
+    "surprisal": 8.769668579101562
+  },
+  {
+    "word": "expected",
+    "surprisal": 16.781509399414062
+  },
+  {
+    "word": "to",
+    "surprisal": 10.216176986694336
+  },
+  {
+    "word": "be",
+    "surprisal": 13.719505310058594
+  },
+  {
+    "word": "alive",
+    "surprisal": 8.590131759643555
+  },
+  {
+    "word": "by",
+    "surprisal": 11.975364685058594
+  },
+  {
+    "word": "2050,",
+    "surprisal": 56.76385974884033
+  },
+  {
+    "word": "according",
+    "surprisal": 12.277055740356445
+  },
+  {
+    "word": "to",
+    "surprisal": 12.16867446899414
+  },
+  {
+    "word": "research",
+    "surprisal": 15.054830551147461
+  },
+  {
+    "word": "by",
+    "surprisal": 13.290754318237305
+  },
+  {
+    "word": "some",
+    "surprisal": 11.495869636535645
+  },
+  {
+    "word": "of",
+    "surprisal": 12.773696899414062
+  },
+  {
+    "word": "the",
+    "surprisal": 10.676729202270508
+  },
+  {
+    "word": "world's",
+    "surprisal": 27.771761894226074
+  },
+  {
+    "word": "leading",
+    "surprisal": 2.264768123626709
+  },
+  {
+    "word": "water",
+    "surprisal": 10.244316101074219
+  },
+  {
+    "word": "scientists.",
+    "surprisal": 27.82069683074951
+  },
+  {
+    "word": "“There",
+    "surprisal": 32.708608627319336
+  },
+  {
+    "word": "will",
+    "surprisal": 11.626537322998047
+  },
+  {
+    "word": "not",
+    "surprisal": 11.010578155517578
+  },
+  {
+    "word": "be",
+    "surprisal": 11.429245948791504
+  },
+  {
+    "word": "enough",
+    "surprisal": 7.176217079162598
+  },
+  {
+    "word": "water",
+    "surprisal": 9.543354988098145
+  },
+  {
+    "word": "available",
+    "surprisal": 7.5957746505737305
+  },
+  {
+    "word": "on",
+    "surprisal": 13.712106704711914
+  },
+  {
+    "word": "current",
+    "surprisal": 11.741602897644043
+  },
+  {
+    "word": "croplands",
+    "surprisal": 52.5179443359375
+  },
+  {
+    "word": "to",
+    "surprisal": 9.475739479064941
+  },
+  {
+    "word": "produce",
+    "surprisal": 10.320026397705078
+  },
+  {
+    "word": "food",
+    "surprisal": 9.282785415649414
+  },
+  {
+    "word": "for",
+    "surprisal": 10.692625045776367
+  },
+  {
+    "word": "the",
+    "surprisal": 11.579280853271484
+  },
+  {
+    "word": "expected",
+    "surprisal": 10.696590423583984
+  },
+  {
+    "word": "nine-billion",
+    "surprisal": 19.883459091186523
+  },
+  {
+    "word": "population",
+    "surprisal": 8.227542877197266
+  },
+  {
+    "word": "in",
+    "surprisal": 10.117391586303711
+  },
+  {
+    "word": "2050",
+    "surprisal": 33.767720222473145
+  },
+  {
+    "word": "if",
+    "surprisal": 10.36575698852539
+  },
+  {
+    "word": "we",
+    "surprisal": 8.978618621826172
+  },
+  {
+    "word": "follow",
+    "surprisal": 14.24000358581543
+  },
+  {
+    "word": "current",
+    "surprisal": 7.675808906555176
+  },
+  {
+    "word": "trends",
+    "surprisal": 14.30195426940918
+  },
+  {
+    "word": "and",
+    "surprisal": 10.351085662841797
+  },
+  {
+    "word": "changes",
+    "surprisal": 14.522294044494629
+  },
+  {
+    "word": "towards",
+    "surprisal": 9.265649795532227
+  },
+  {
+    "word": "diets",
+    "surprisal": 10.757363319396973
+  },
+  {
+    "word": "common",
+    "surprisal": 13.881006240844727
+  },
+  {
+    "word": "in",
+    "surprisal": 10.872234344482422
+  },
+  {
+    "word": "western",
+    "surprisal": 7.443427085876465
+  },
+  {
+    "word": "nations,”",
+    "surprisal": 31.5438232421875
+  },
+  {
+    "word": "the",
+    "surprisal": 10.543730735778809
+  },
+  {
+    "word": "report",
+    "surprisal": 12.342741012573242
+  },
+  {
+    "word": "by",
+    "surprisal": 12.260815620422363
+  },
+  {
+    "word": "Malik",
+    "surprisal": 6.758233547210693
+  },
+  {
+    "word": "Falkenmark",
+    "surprisal": 44.62579345703125
+  },
+  {
+    "word": "and",
+    "surprisal": 8.343838691711426
+  },
+  {
+    "word": "colleagues",
+    "surprisal": 13.14008903503418
+  },
+  {
+    "word": "at",
+    "surprisal": 11.708918571472168
+  },
+  {
+    "word": "the",
+    "surprisal": 10.406778335571289
+  },
+  {
+    "word": "Stockholm",
+    "surprisal": 11.523187637329102
+  },
+  {
+    "word": "International",
+    "surprisal": 9.018115043640137
+  },
+  {
+    "word": "Water",
+    "surprisal": 13.089879035949707
+  },
+  {
+    "word": "Institute",
+    "surprisal": 10.475912094116211
+  },
+  {
+    "word": "(SIWI)",
+    "surprisal": 77.06430721282959
+  },
+  {
+    "word": "said.",
+    "surprisal": 27.569873809814453
+  }
+]

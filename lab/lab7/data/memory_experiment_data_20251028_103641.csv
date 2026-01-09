@@ -1,0 +1,26 @@
+﻿trial_id,session_id,timestamp,language,difficulty,word_count,target_words,user_responses,correct_words,correct_count,total_count,accuracy,reaction_time
+1,20251028_103641,2025-10-28 10:38:55,English,simple,4,"red, table, friend, blue","red, table, friend, blue","red, table, friend, blue",4,4,1.0,9.326936960220337
+2,20251028_103641,2025-10-28 10:42:25,English,simple,4,"friend, sun, table, school","friend, sun, table, school","friend, sun, table, school",4,4,1.0,9.223615884780884
+3,20251028_103641,2025-10-28 10:44:08,English,simple,4,"book, sun, school, red","book, sun, school, red","book, sun, school, red",4,4,1.0,7.187443971633911
+4,20251028_103641,2025-10-28 10:45:24,Chinese,simple,4,"高兴, 月亮, 飞机, 汽车","高兴, 月亮, 飞机, 汽车","高兴, 月亮, 飞机, 汽车",4,4,1.0,8.684011936187744
+5,20251028_103641,2025-10-28 10:49:38,English,simple,4,"table, banana, moon, plane","table, banana, moon, plain","table, banana, moon",3,4,0.75,9.701993942260742
+6,20251028_103641,2025-10-28 10:50:39,English,simple,4,"banana, plane, car, table","banana, plane, car, table","banana, plane, car, table",4,4,1.0,9.216602087020874
+7,20251028_103641,2025-10-28 10:51:32,English,simple,4,"apple, happy, blue, moon","apple, happy, blue, moon","apple, happy, blue, moon",4,4,1.0,6.758422136306763
+8,20251028_103641,2025-10-28 10:53:00,Chinese,simple,4,"苹果, 书本, 跑步, 红色","苹果, 书本, 跑步, 红色","苹果, 书本, 跑步, 红色",4,4,1.0,8.526222944259644
+9,20251028_103641,2025-10-28 10:53:40,Chinese,simple,4,"蓝色, 香蕉, 书本, 家庭","蓝色, 香蕉, 书本, 家庭","蓝色, 香蕉, 书本, 家庭",4,4,1.0,9.394763708114624
+10,20251028_103641,2025-10-28 10:54:24,Chinese,simple,4,"香蕉, 跑步, 书本, 高兴","香蕉, 跑步, 书本, 高兴","香蕉, 跑步, 书本, 高兴",4,4,1.0,8.13574504852295
+11,20251028_103641,2025-10-28 10:55:16,English,hard,4,"ordinary, deep, logic, comprehensive","ordinary, deep, logic, conprehensive","ordinary, deep, logic",3,4,0.75,10.520541906356812
+12,20251028_103641,2025-10-28 10:55:52,English,hard,4,"ordinary, logic, unique, dialectic","ordinary, logic, unique, dialogic","ordinary, logic, unique",3,4,0.75,9.882524967193604
+13,20251028_103641,2025-10-28 10:56:32,English,hard,4,"complex, precise, logic, dialectic","complex, precise, logic, dialectic","complex, precise, logic, dialectic",4,4,1.0,12.22196102142334
+14,20251028_103641,2025-10-28 10:57:12,Chinese,hard,4,"客观, 辩证, 肤浅, 平凡","客观, 肤浅, 辩证, 平凡","客观, 肤浅, 辩证, 平凡",4,4,1.0,11.979123830795288
+15,20251028_103641,2025-10-28 10:57:47,Chinese,hard,4,"主观, 逻辑, 独特, 客观","主观, 逻辑, 独特, 客观","主观, 逻辑, 独特, 客观",4,4,1.0,9.922461986541748
+16,20251028_103641,2025-10-28 10:58:51,Chinese,simple,6,"高兴, 红色, 跑步, 朋友, 飞机, 苹果","高兴, 红色, 跑步, 朋友, 飞机, 苹果","高兴, 红色, 跑步, 朋友, 飞机, 苹果",6,6,1.0,12.419900894165039
+17,20251028_103641,2025-10-28 10:59:32,Chinese,simple,6,"香蕉, 红色, 飞机, 蓝色, 汽车, 跑步","香蕉, 红色, 飞机, 蓝色, 汽车, 跑步","香蕉, 红色, 飞机, 蓝色, 汽车, 跑步",6,6,1.0,9.69227409362793
+18,20251028_103641,2025-10-28 11:00:17,English,simple,6,"banana, happy, sun, moon, red, school","banana, happy, sun, moon, red, school","banana, happy, sun, moon, red, school",6,6,1.0,12.373924255371094
+19,20251028_103641,2025-10-28 11:00:56,English,simple,6,"red, book, blue, plane, sun, run","red, book, blue, plane, sun, run","red, book, blue, plane, sun, run",6,6,1.0,11.031628847122192
+20,20251028_103641,2025-10-28 11:01:38,English,simple,6,"happy, school, table, moon, book, family","happy, school, moon, book, table, family","happy, school, moon, book, table, family",6,6,1.0,13.51861834526062
+21,20251028_112257,2025-10-28 11:24:12,English,hard,6,"comprehensive, subjective, excellent, objective, system, logic","comprehensive, subjective, o, objective, system, logic","comprehensive, subjective, objective, system, logic",5,6,0.8333333333333334,20.438133716583252
+22,20251028_112257,2025-10-28 11:25:02,English,hard,6,"complex, ordinary, logic, precise, unique, comprehensive","complex, ordinary, logic, unique, comprehensive","complex, ordinary, logic, unique, comprehensive",5,6,0.8333333333333334,16.33664107322693
+23,20251028_112257,2025-10-28 11:26:26,English,hard,6,"deep, comprehensive, abstract, excellent, superficial, general","deep, comprehensive, abstract, excellent, supervision, general","deep, comprehensive, abstract, excellent, general",5,6,0.8333333333333334,19.767870903015137
+24,20251028_112257,2025-10-28 11:27:51,Chinese,hard,6,"系统, 客观, 逻辑, 抽象, 复杂, 全面","系统, 客观, 逻辑, 抽象, 复杂, 全面","系统, 客观, 逻辑, 抽象, 复杂, 全面",6,6,1.0,15.687357902526855
+25,20251028_112257,2025-10-28 11:28:35,Chinese,hard,6,"客观, 系统, 平凡, 抽象, 主观, 全面","客观, 系统, 平凡, 抽象, 主观, 全面","客观, 系统, 平凡, 抽象, 主观, 全面",6,6,1.0,12.13895320892334
